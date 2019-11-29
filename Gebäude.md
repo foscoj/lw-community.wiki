@@ -44,7 +44,7 @@
 
  * [Handelsposten](./GebäudeHandelsposten)
  * [Handelszentrum](./GebäudeHandelszentrum)
- * [Bank](./GebäudeBank])
+ * [Bank](./GebäudeBank)
 
 ## Spezialgebäude
 
