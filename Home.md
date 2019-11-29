@@ -1,6 +1,14 @@
 # Last-War Community Wiki
 Welcome to the Last War community wiki!
 
+## LW-Beschreibung
+
+ * [Gebäude](./Gebäude)
+
+## Verbesserungsvorschläge
+
+ * [konzeptionelle Probleme](./Probleme)
+
 ## LW-Formelsammlung
 von Vanitas
 
