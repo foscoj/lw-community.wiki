@@ -4,6 +4,8 @@ Welcome to the Last War community wiki!
 ## LW-Beschreibung
 
  * [Gebäude](./Gebäude)
+ * [Forschungen](./Forschungen)
+ * [Planetenklassen](./Planetenklassen)
 
 ## Verbesserungsvorschläge
 
