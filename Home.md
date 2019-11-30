@@ -3,6 +3,7 @@ Welcome to the Last War community wiki!
 
 ## LW-Beschreibung
 
+ * [Rassen](./Rassen)
  * [Gebäude](./Gebäude)
  * [Forschungen](./Forschungen)
  * [Planetenklassen](./Planetenklassen)
