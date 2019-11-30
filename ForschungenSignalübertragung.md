@@ -5,5 +5,5 @@ Die Erforschung der Signalübertragung wird zur Konstruktion von Frühwarnanlage
 Punkte: n * 5
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 1 
 

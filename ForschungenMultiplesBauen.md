@@ -5,6 +5,6 @@ Mit dieser Technologie ist es möglich zwei Gebäude gleichzeitig auf jedem Plan
 Punkte: 20 * n
 
 Vorraussetzungen:
- - Hauptquartier 15 (Gebäude)
- - Forschungszentrale 10 (Gebäude)
+ - [Hauptquartier](./GebäudeHauptquartier) 15 
+ - [Forschungszentrale](./GebäudeForschungszentrale) 10 
 

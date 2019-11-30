@@ -5,5 +5,5 @@ Diese leichten Triebwerke verleihen den Schiffen eine höhere Reichweite über d
 Punkte: 12 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
- - Ionisation 3
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2 
+ - [Ionisation](./ForschungenIonisation) 3

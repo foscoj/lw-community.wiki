@@ -5,7 +5,7 @@ Durch diese hinterhältige Technologie ist es möglich fliegende Schiffe zu verb
 Punkte: 75 * N
 
 Vorraussetzungen:
- - Forschungszentrale 15 (Gebäude)
- - Spionage 15 (Forschung)
- - Erweiterte Spionage 5 (Forschung)
- - Signalübertragung 5
+ - [Forschungszentrale](./GebäudeForschungszentrale) 15 
+ - [Spionage](./ForschungenSpionage) 15 
+ - [Erweiterte Spionage](./ForschungenErweiterteSpionage) 5 
+ - [Signalübertragung](./ForschungenSignalübertragung) 5

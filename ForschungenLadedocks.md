@@ -5,5 +5,5 @@ Die Gerüste der Raumschiffe sind Grundsätzlich nicht für den Transport von Ro
 Punkte: 5 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2 
 

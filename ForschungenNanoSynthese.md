@@ -5,5 +5,5 @@ In der Welt der kleinsten Teilchen gibt es unvorstellbare Möglichkeiten zur Man
 Punkte: 30 * N
 
 Vorraussetzungen:
- - Forschungszentrale 25 (Gebäude)
- - Nanotechnologie 7
+ - [Forschungszentrale](./GebäudeForschungszentrale) 25 
+ - [Nanotechnologie](./ForschungenNanotechnologie) 7

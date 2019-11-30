@@ -7,5 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 100
 
 Vorraussetzungen:
- - Verbrennungstechnik 2 (Forschung) 
- - Kernkraftwerk 10 (Gebäude)
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 2 

@@ -7,4 +7,4 @@ Benötigte Energie: 2
 Punkte: n * 35
 
 Vorraussetzungen:
- - Spionage 1 (Forschung)
+ - [Spionage](./ForschungenSpionage) 1 

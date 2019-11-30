@@ -5,5 +5,5 @@ Dieser Forschungszweig beschäftigt sich mit der Entwicklung und synthetischen H
 Punkte: 4 * N
 
 Vorraussetzungen:
- - Forschungszentrale 10 (Gebäude)
- - Verbrennungstechnik 5
+ - [Forschungszentrale](./GebäudeForschungszentrale) 10 
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 5

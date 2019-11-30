@@ -5,5 +5,5 @@ Die Strahlenforschung besch채ftigt sich mit der B체ndelung von Energie zu milit�
 Punkte: 3 * N
 
 Vorraussetzungen:
- - Forschungszentrale 15 (Geb채ude)
- - Energieb체ndelung 8
+ - [Forschungszentrale](./Geb채udeForschungszentrale) 15 
+ - [Energieb체ndelung](./ForschungenEnergieb체ndelung) 8

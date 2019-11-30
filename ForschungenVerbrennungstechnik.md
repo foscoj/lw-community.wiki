@@ -5,5 +5,5 @@ Die Forschung der Verbrennungstechnik bildet die Grundlage für die Konstruktion
 Punkte: 19 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2 
 

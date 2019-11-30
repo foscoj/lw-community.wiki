@@ -5,6 +5,6 @@ Diese Forschung ist sehr mächtig und ermöglicht es, Torpedos und taktische Flu
 Punkte: 100 * N
 
 Vorraussetzungen:
- - Forschungszentrale 30 (Gebäude)
- - Raketenforschung 5
- - Verbrennungstechnik 10
+ - [Forschungszentrale](./GebäudeForschungszentrale) 30 
+ - [Raketenforschung](./ForschungenRaketenforschung) 5
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 10

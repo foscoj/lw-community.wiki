@@ -5,6 +5,6 @@ Der Einsatz von Teleportern in der Defensive stellt eine Revolution der Weltraum
 Punkte: 65 * N
 
 Vorraussetzungen:
- - Forschungszentrale 30 (Gebäude)
- - Hochtechnologie 3
- - Energiebündelung 8
+ - [Forschungszentrale](./GebäudeForschungszentrale) 30 
+ - [Hochtechnologie](./ForschungenHochtechnologie) 3
+ - [Energiebündelung](./ForschungenEnergiebündelung) 8

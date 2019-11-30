@@ -7,4 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Roheisenmine 3 (Gebäude)
+ - [Roheisenmine](./GebäudeRoheisenmine) 3 

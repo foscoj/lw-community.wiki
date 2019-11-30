@@ -5,5 +5,5 @@ Diese Technologie stellt die Grundlage des interstellaren Handels dar. Mit der E
 Punkte: 15 * N
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Gebäude)
- - Spionage 1 (Forschung)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 1
+ - [Spionage](./ForschungenSpionage) 1 

@@ -7,5 +7,5 @@ Benötigte Energie: 8
 Punkte: n * 40
 
 Vorraussetzungen:
- - Kernkraftwerk 10 (Gebäude)
- - Interstellarer Handel 5 (Forschung)
+ - [Kernkraftwerk](./GebäudeKernkraftwerk) 10 
+ - [Interstellarer Handel](./ForschungenInterstellarerHandel) 5 

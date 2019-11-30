@@ -5,6 +5,6 @@ Dieser leistungsfähige Antrieb ermöglicht schnelle Flüge innerhalb einer Gala
 Punkte: 18 * N
 
 Vorraussetzungen:
- - Forschungszentrale 20 (Gebäude)
- - Verbrennungstechnik 5
- - Ionisation 9
+ - [Forschungszentrale](./GebäudeForschungszentrale) 20 
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 5
+ - [Ionisation](./ForschungenIonisation) 9

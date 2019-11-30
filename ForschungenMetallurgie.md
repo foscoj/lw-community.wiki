@@ -5,5 +5,5 @@ Die Metallurgie beschäftigt sich mit der Herstellung von Legierungen zur Panzer
 Punkte: 15 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2
 

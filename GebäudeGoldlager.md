@@ -7,4 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Hauptquartier 3 (Gebäude)
+ - [Hauptquartier](./GebäudeHauptquartier) 3 

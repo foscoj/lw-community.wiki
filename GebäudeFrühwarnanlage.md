@@ -7,4 +7,4 @@ Benötigte Energie: 2
 Punkte: n * 15
 
 Vorraussetzungen:
- - Signalübertragung 1 (Forschung)
+ - [Signalübertragung](./ForschungenSignalübertragung) 1 

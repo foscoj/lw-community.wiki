@@ -5,5 +5,5 @@ Die Forschung der Ionisation ermöglicht die Produktion von ersten einfachen abe
 Punkte: 9 * N
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 1 
 

@@ -7,6 +7,6 @@ Benötigte Energie: 4
 Punkte: n * 80
 
 Vorraussetzungen:
- - Ionisation 1 (Forschung)
- - Spionagestation 1 (Gebäude)
- - Interstellarer Handel 1 (Forschung)
+ - [Ionisation](./ForschungenIonisation) 1 
+ - [Spionagestation](./GebäudeSpionagestation) 1 
+ - [Interstellarer Handel](./ForschungenInterstellarerHandel) 1 

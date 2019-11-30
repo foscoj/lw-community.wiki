@@ -7,6 +7,6 @@ Benötigte Energie: 4
 Punkte: n * 50
 
 Vorraussetzungen: 
- - Spionage 1 (Forschung)
- - Schiffskonstruktion 1 (Forschung)
- - Signalübertragung 1 (Forschung)
+ - [Spionage](./ForschungenSpionage) 1 
+ - [Schiffskonstruktion](./ForschungenSchiffskonstruktion) 1 
+ - [Signalübertragung](./ForschungenSignalübertragung) 1 

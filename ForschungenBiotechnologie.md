@@ -5,5 +5,5 @@ Dieser Forschungszweig befasst sich mit allen Formen der biologischen Kriegsfüh
 Punkte: 10 * N
 
 Vorraussetzungen:
- - Forschungszentrale 15 (Gebäude)
- - Ionisation 7
+ - [Forschungszentrale](./GebäudeForschungszentrale) 15 
+ - [Ionisation](./ForschungenIonisation) 7

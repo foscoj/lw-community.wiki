@@ -5,5 +5,5 @@ Die taktische Kriegsf체hrung ist der Schl체ssel f체r eine funktionierende Milit�
 Punkte: 10 * N
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Geb채ude)
+ - [Forschungszentrale](./Geb채udeForschungszentrale) 1 
 

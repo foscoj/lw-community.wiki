@@ -5,6 +5,6 @@
 Punkte: 50 * N
 
 Vorraussetzungen:
- - Forschungszentrale 40 (Gebäude)
- - Hyperraumantrieb 5
- - Hochtechnologie 6
+ - [Forschungszentrale](./GebäudeForschungszentrale) 40 
+ - [Hyperraumantrieb](./ForschungenHyperraumantrieb) 5
+ - [Hochtechnologie](./ForschungenHochtechnologie) 6

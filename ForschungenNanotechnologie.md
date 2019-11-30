@@ -5,5 +5,5 @@ Die Nanotechnologie ermöglicht es jeden beliebigen Festkörper aus Carbon Nanot
 Punkte: 35 * N
 
 Vorraussetzungen:
- - Forschungszentrale 5 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 5 
 

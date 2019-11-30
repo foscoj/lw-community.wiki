@@ -7,4 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Frurozinherstellung 3 (Gebäude)
+ - [Frurozinherstellung](./GebäudeFrurozinherstellung) 3 

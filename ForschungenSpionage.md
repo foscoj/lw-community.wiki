@@ -5,4 +5,4 @@ Diese Technologie wird zum Bau von Spionagemodulen und Planetenscannern benötig
 Punkte: n * 5
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 1 

@@ -5,5 +5,5 @@ Energiebündelung stellt die Grundlage für die Konstruktion von Strahlenwaffen 
 Punkte: 8 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2 
 

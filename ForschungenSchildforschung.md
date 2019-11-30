@@ -5,6 +5,6 @@ Durch Konzentrierung von Schildenergie lässt sich die Effizienz dieser Schiffde
 Punkte: 16 * N
 
 Vorraussetzungen:
- - Forschungszentrale 12 (Gebäude)
- - Energiebündelung 6
+ - [Forschungszentrale](./GebäudeForschungszentrale) 12 
+ - [Energiebündelung](./ForschungenEnergiebündelung) 6
 

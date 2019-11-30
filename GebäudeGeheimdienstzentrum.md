@@ -7,6 +7,6 @@ Benötigte Energie: 4
 Punkte: 4 * n^2 + 10 * n
 
 Vorraussetzungen:
- - Hauptquartier 10 (Gebäude)
- - Kernkraftwerk 5 (Gebäude)
- - Taktische Kriegsführung 6 (Forschung)
+ - [Hauptquartier](./GebäudeHauptquartier) 10 
+ - [Kernkraftwerk](./GebäudeKernkraftwerk) 5 
+ - [Taktische Kriegsführung](./ForschungenTaktischeKriegsführung) 6 

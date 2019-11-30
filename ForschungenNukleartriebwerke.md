@@ -5,7 +5,7 @@ Ermöglicht die Produktion von einfachen Antrieben für den effektiven systemint
 Punkte: 10 * N
 
 Vorraussetzungen:
- - Forschungszentrale 2 (Gebäude)
- - Hauptquartier 3
- - Verbrennungstechnik 1
+ - [Forschungszentrale](./GebäudeForschungszentrale) 2 
+ - [Hauptquartier](./GebäudeHauptquartier) 3
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 1
 

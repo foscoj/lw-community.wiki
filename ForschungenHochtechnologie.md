@@ -5,5 +5,5 @@ In diesem Forschungszweig sind alle bahnbrechenden Entwicklungen, die Grundlage 
 Punkte: 6 * N
 
 Vorraussetzungen:
- - Forschungszentrale 20 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 20 
 

@@ -5,6 +5,6 @@ Durch die erweiterte Spionage ist es möglich Observationseinheiten zu produzier
 Punkte: 5 * n
 
 Vorraussetzungen:
- - Forschungszentrale 5 (Gebäude)
- - Spionage 10 (Forschung)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 5 
+ - [Spionage](./ForschungenSpionage) 10 
 

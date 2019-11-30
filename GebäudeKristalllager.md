@@ -7,4 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Kristallförderungsanlage 3 (Gebäude)
+ - [Kristallförderungsanlage](./GebäudeKristallförderungsanlage) 3 

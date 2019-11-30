@@ -5,5 +5,5 @@ Damit ist es möglich seine eigenen Schiffmodelle aus einer Auswahl von Rümpfen
 Punkte: 30 * N
 
 Vorraussetzungen:
- - Forschungszentrale 1 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 1 
 

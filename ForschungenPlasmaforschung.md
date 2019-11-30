@@ -5,6 +5,6 @@ Die Plasmaforschung ermöglicht den Bau und die Verbesserung von mächtigen Plas
 Punkte: 2 * N
 
 Vorraussetzungen:
- - Forschungszentrale 10 (Gebäude)
- - Ionisation 8
+ - [Forschungszentrale](./GebäudeForschungszentrale) 10 
+ - [Ionisation](./ForschungenIonisation) 8
 

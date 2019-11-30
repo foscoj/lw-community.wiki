@@ -7,4 +7,4 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Orizingewinnungsanlage 3 (Gebäude)
+ - [Orizingewinnungsanlage](./GebäudeOrizingewinnungsanlage) 3 

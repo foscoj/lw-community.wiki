@@ -5,5 +5,5 @@ Die Kolonieverwaltung wird benötigt, um die Ordnung auf abgelegenen Kolonien Ih
 Punkte: 80 * N
 
 Vorraussetzungen:
- - Forschungszentrale 15 (Gebäude)
+ - [Forschungszentrale](./GebäudeForschungszentrale) 15 
 

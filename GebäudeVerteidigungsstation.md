@@ -7,5 +7,5 @@ Benötigte Energie: 3
 Punkte: n * 50
 
 Vorraussetzungen:
- - Spionagestation 1 (Gebäude)
- - Hauptquartier 1 (Gebäude)
+ - [Spionagestation](./GebäudeSpionagestation) 1 
+ - [Hauptquartier](./GebäudeHauptquartier) 1 

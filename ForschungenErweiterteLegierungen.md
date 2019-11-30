@@ -5,5 +5,5 @@ Diese Technologie befasst sich mit der Herstellung von superharten Metalllegieru
 Punkte: 7 * N
 
 Vorraussetzungen:
- - Forschungszentrale 12 (Gebäude)
- - Metallurgie 8
+ - [Forschungszentrale](./GebäudeForschungszentrale) 12 
+ - [Metallurgie](./ForschungenMetallurgie) 8

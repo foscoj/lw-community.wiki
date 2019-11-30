@@ -5,5 +5,5 @@ Die Raketenforschung befasst sich mit der Konstruktion von Raketen und Torpedos 
 Punkte: 13 * N
 
 Vorraussetzungen:
- - Forschungszentrale 20 (Gebäude)
- - Verbrennungstechnik 8
+ - [Forschungszentrale](./GebäudeForschungszentrale) 20 
+ - [Verbrennungstechnik](./ForschungenVerbrennungstechnik) 8

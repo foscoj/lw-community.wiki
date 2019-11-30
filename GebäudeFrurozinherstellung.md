@@ -7,6 +7,6 @@ Benötigte Energie: 1
 Punkte: n * 4
 
 Vorraussetzungen:
- - Hauptquartier 3 (Gebäude)
- - Orizingewinnungsanlage 3 (Gebäude)
- - Frubinsammler 3 (Gebäude)
+ - [Hauptquartier](./GebäudeHauptquartier) 3 
+ - [Orizingewinnungsanlage](./GebäudeOrizingewinnungsanlage) 3 
+ - [Frurozinherstellung](./GebäudeFrurozinherstellung) 3 

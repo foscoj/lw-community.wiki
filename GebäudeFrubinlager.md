@@ -7,5 +7,5 @@ Benötigte Energie: 1
 Punkte: n * 2
 
 Vorraussetzungen:
- - Frubinsammler 3 (Gebäude)
+ - [Frubinsammler](./GebäudeFrubinsammler) 3 
 
