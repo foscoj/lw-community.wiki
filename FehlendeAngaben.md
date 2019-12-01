@@ -18,12 +18,25 @@ jeweils Kosten, Bauzeit und Werte.
 
 ## Gebäude
 
- * [Recycler (Terraner)](./GebäudeRecycler) Vorraussetzungen
- * [Werkstatt (Terraner)](./GebäudeWerkstatt) Vorraussetzungen
- * [Kreditinstitut (Xianer)](./GebäudeKreditinstitut) Vorraussetzungen
+ * [Recycler (Terraner)](./GebäudeRecycler) 
+ * [Werkstatt (Terraner)](./GebäudeWerkstatt) 
+ * [Kreditinstitut (Xianer)](./GebäudeKreditinstitut) 
+
+jeweils Vorraussetzungen
+
+## Handelsposten - Schiffe
+
+ * [Transporter](./HandelspostenSchiffeTransporter)
+ * [Fury](./HandelspostenSchiffeFury)
+ * [Last-War Fighter](./HandelspostenSchiffeLastWarFighter)
+ * [Hornet](./HandelspostenSchiffeHornet)
+ * [Last-War Bomber](./HandelspostenSchiffeLastWarBomber)
+ * [Minotaurus](./HandelspostenSchiffeMinotaurus)
+ * [Kolonisationsschiff](./HandelspostenSchiffeKolonisationsschiff)
+
+jeweils Kosten und Lieferzeit
 
 ## ToDo
 
- * Handelsposten Schiffe
  * Schiffskomponenten
 
