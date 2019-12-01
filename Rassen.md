@@ -15,7 +15,7 @@ Bei der Produktion von Raumschiffen benötigen sie weniger wertvolle Rohstoffe, 
  * Schiffskosten -33%
  * Schiffsantriebe Masse -40%
  * Handelszentrum Kosten +2,5%
- * Verteidigungsstation ???
+ * Verteidigungsstation Kosten +20%
 
 ### Spezialgebäude
 
@@ -37,7 +37,7 @@ Die Noberianer leben in einer technokratischen Gesellschaft und verfügen über 
  * Teleport +20%
  * Strahlen -20%
  * Schilde +15%
- * Verteidigungsstation ???
+ * Verteidigungsstation Kosten -20%
 
 ### Spezialgebäude
 

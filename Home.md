@@ -6,6 +6,7 @@ Welcome to the Last War community wiki!
  * [Rassen](./Rassen)
  * [Gebäude](./Gebäude)
  * [Forschungen](./Forschungen)
+ * [Verteidigung](./Verteidigung)
  * [Planetenklassen](./Planetenklassen)
 
 ## Verbesserungsvorschläge
