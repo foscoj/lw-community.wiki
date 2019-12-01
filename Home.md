@@ -9,6 +9,8 @@ Welcome to the Last War community wiki!
  * [Verteidigung](./Verteidigung)
  * [Planetenklassen](./Planetenklassen)
 
+-> [Fehlende Angaben](./FehlendeAngaben)
+
 ## Verbesserungsvorschläge
 
  * [konzeptionelle Probleme](./Probleme)
