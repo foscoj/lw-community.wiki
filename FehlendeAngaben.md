@@ -36,9 +36,9 @@ jeweils Vorraussetzungen
 
 jeweils Kosten und Lieferzeit
 
-## ToDo
+## Raumschifffabrik-Komponenten
 
- * Schiffskomponenten
+Kosten, Werte und Bauzeit für alle Komponenten
 
 
 

@@ -8,6 +8,7 @@ Welcome to the Last War community wiki!
  * [Forschungen](./Forschungen)
  * [Verteidigung](./Verteidigung)
  * [Planetenklassen](./Planetenklassen)
+ * [Raumschifffabrik - Komponenten](./Raumschifffabrik - Komponenten)
  * [Handelsposten - Schiffe](./HandelspostenSchiffe)
 
 -> [Fehlende Angaben](./FehlendeAngaben)
