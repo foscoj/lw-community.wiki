@@ -28,3 +28,5 @@ Lieferzeit:
  * [Ladedocks](./ForschungenLadedocks) 6
  * [Strahlenforschung](./ForschungenStrahlenforschung) 3
  * [Biotechnologie](./ForschungenBiotechnologie) 3
+
+

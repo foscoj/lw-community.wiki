@@ -28,3 +28,4 @@ Lieferzeit:
  * [Antimaterietechnologie](./ForschungenAntimaterietechnologie) 3
  * [Teleporttechnologie](./ForschungenTeleporttechnologie) 6
 
+

@@ -26,3 +26,5 @@ Lieferzeit:
  * [Schiffskonstruktion](./ForschungenSchiffskonstruktion) 5
  * [Hyperraumantrieb](./ForschungenHyperraumantrieb) 1
  * [Ladedocks](./ForschungenLadedocks) 6
+
+    

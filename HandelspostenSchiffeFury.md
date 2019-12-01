@@ -27,3 +27,5 @@ Lieferzeit:
  * [Schiffskonstruktion](./ForschungenSchiffskonstruktion) 2
  * [Strahlenforschung](./ForschungenStrahlenforschung) 1
  * [Schildforschung](./ForschungenSchildforschung) 1
+
+

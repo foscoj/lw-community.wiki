@@ -28,3 +28,5 @@ Lieferzeit:
  * [Plasmaforschung](./ForschungenPlasmaforschung) 3
  * [Teleporttechnologie](./ForschungenTeleporttechnologie) 1
 
+
+
