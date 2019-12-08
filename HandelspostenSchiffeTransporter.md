@@ -11,12 +11,12 @@ Der Transporter nimmt kann mehr Einheiten von geplünderten Rohstoffen aufnehmen
 
 ## Kosten
 
- * Fe:
- * Kris:
- * Frub:
- * Ori:
- * Fruro:
- * Gold:
+ * Fe: 21000
+ * Kris: 750
+ * Frub: 6000
+ * Ori: 0
+ * Fruro: 600
+ * Gold: 0
 
 Lieferzeit:
 

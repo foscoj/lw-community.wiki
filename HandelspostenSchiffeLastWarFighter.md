@@ -11,12 +11,12 @@ Der Last-War Fighter besticht durch seine hohe Geschwindigkeit und Kampfstärke.
 
 ## Kosten
 
- * Fe:
- * Kris:
- * Frub:
- * Ori:
- * Fruro:
- * Gold:
+ * Fe: 3375
+ * Kris: 2325
+ * Frub: 4125
+ * Ori: 1725
+ * Fruro: 2137
+ * Gold: 0
 
 Lieferzeit:
 

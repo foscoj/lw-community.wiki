@@ -16,6 +16,7 @@ Bei der Produktion von Raumschiffen benötigen sie weniger wertvolle Rohstoffe, 
  * Schiffsantriebe Masse -40%
  * Handelszentrum Kosten +2,5%
  * Verteidigungsstation Kosten +20%
+ * Handelsposten Kosten +??%
 
 ### Spezialgebäude
 
@@ -38,6 +39,7 @@ Die Noberianer leben in einer technokratischen Gesellschaft und verfügen über 
  * Strahlen -20%
  * Schilde +15%
  * Verteidigungsstation Kosten -20%
+ * Handelposten Kosten +40%
 
 ### Spezialgebäude
 
@@ -65,6 +67,7 @@ Die Terraner ist die ausgeglichenste Rasse im Last-War Universum. Mit der Werkst
  * Teleport +10%
  * Strahlen +10% (angekündigt, aber nicht implementiert)
  * Schilde +10% (angekündigt, aber nicht implementiert)
+ * Handelposten Kosten +40%
 
 ### Spezialgebäude
 
@@ -82,7 +85,6 @@ Für die Finanzierung ihrer Projekte können sie ihr Kreditinstitut nutzen, welc
 
  * Rohstoffproduktion +10% (außer Gold)
  * Handelszentrum Kosten -5%
- * Handelposten Kosten -??%
 
 ### Spezialgebäude
 
