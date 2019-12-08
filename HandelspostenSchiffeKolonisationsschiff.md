@@ -11,11 +11,11 @@ Das Kolonisationsschiff verfügt über den Hyperraumantrieb und kann die Grenzen
 
 ## Kosten
 
- * Fe: 15750
- * Kris: 9750
- * Frub: 8250
- * Ori: 7500
- * Fruro: 6750
+ * Fe: 21000
+ * Kris: 13000
+ * Frub: 11000
+ * Ori: 10000
+ * Fruro: 9000
  * Gold: 0
 
 Lieferzeit:

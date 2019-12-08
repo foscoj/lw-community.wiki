@@ -11,11 +11,11 @@ Der Driller ist ein schnelles, wendiges und leichtes Schiff mit einer geringen L
 
 ## Kosten
 
- * Fe: 1050
- * Kris: 600
- * Frub: 300
- * Ori: 75
- * Fruro: 75
+ * Fe: 1400
+ * Kris: 800
+ * Frub: 500
+ * Ori: 100
+ * Fruro: 100
  * Gold: 0
 
 Lieferzeit: 3:30:00

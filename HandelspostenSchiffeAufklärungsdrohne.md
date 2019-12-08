@@ -4,11 +4,11 @@ Aufklärungsdrohnen dienen zum Erforschen des Universums. Mit ihnen lassen sich 
 
 ## Kosten
 
- * Fe: 112
- * Kris: 262
- * Frub: 450
+ * Fe: 150
+ * Kris: 350
+ * Frub: 600
  * Ori: 0
- * Fruro: 75
+ * Fruro: 100
  * Gold: 0
 
 Lieferzeit: 3:00:00

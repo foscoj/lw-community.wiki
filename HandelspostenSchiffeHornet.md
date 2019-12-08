@@ -11,11 +11,11 @@ Die Hornet ist ein mittleres Schiff mit hoher Frachtkapazität. Mit sehr hohen A
 
 ## Kosten
 
- * Fe: 11250
- * Kris: 7125
- * Frub: 4500
- * Ori: 2250
- * Fruro: 3750
+ * Fe: 15000
+ * Kris: 9500
+ * Frub: 6000
+ * Ori: 3000
+ * Fruro: 5000
  * Gold: 0
 
 Lieferzeit:
