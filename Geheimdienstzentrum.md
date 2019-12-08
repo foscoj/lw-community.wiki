@@ -1,7 +1,7 @@
 # Geheimdienstzentrum
 
  * Aufladung: 10% pro Tag
- * Erfolg abhängig von der eigener Spionage, erweiterten Spionage und Spionagestation sowie der Spionageabwehr des Zieles
+ * Erfolg abhängig von der eigenen Spionage, erweiterten Spionage und Spionagestation sowie der Spionageabwehr des Zieles
  * Kosten abhängig von den Forschungspunken (FP) des Zieles
 
 ## Aktionen
