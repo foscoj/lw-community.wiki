@@ -1,5 +1,7 @@
 # Last-War Community Wiki
-Welcome to the Last War community wiki!
+Willkommen im Last-War Community Wiki. 
+
+Um das Wiki zu editieren, ist nur ein GitHub-Account notwendig. Für Schreibrechte auf das Repository wendet euch bitte an jonas/FosCo ( [Discord](https://discord.gg/HfDsGMw) / [Forum](https://forum.last-war.de/memberlist.php?mode=viewprofile&u=711) ).
 
 ## LW-Beschreibung
 
