@@ -20,7 +20,7 @@ Welcome to the Last War community wiki!
 ## LW-Formelsammlung
 <sub>von Vanitas</sub>
 
-Die [LW-Formelsammlung](https://github.com/foscoj/lw-community/blob/master/Formelsammlung/LW-Formelsammlung.xlsx) enthält Formeln für Konstruktionen, Forschungen, Rohstoffe und Flugzeiten.
+Die [LW-Formelsammlung](https://github.com/foscoj/lw-community/raw/master/Formelsammlung/LW-Formelsammlung.xlsx) enthält Formeln für Konstruktionen, Forschungen, Rohstoffe und Flugzeiten.
 
 ## Last War Manager
 
