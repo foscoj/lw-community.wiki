@@ -18,7 +18,7 @@ Die Hornet ist ein mittleres Schiff mit hoher Frachtkapazität. Mit sehr hohen A
  * Fruro: 5000
  * Gold: 0
 
-Lieferzeit:
+Lieferzeit: 6:30:00
 
 ## Vorraussetzungen
 

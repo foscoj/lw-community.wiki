@@ -18,7 +18,7 @@ Das Kolonisationsschiff verfügt über den Hyperraumantrieb und kann die Grenzen
  * Fruro: 9000
  * Gold: 0
 
-Lieferzeit:
+Lieferzeit: 16:00:00
 
 ## Vorraussetzungen
 

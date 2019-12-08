@@ -18,7 +18,7 @@ Der Last-War Fighter besticht durch seine hohe Geschwindigkeit und Kampfstärke.
  * Fruro: 2850
  * Gold: 0
 
-Lieferzeit:
+Lieferzeit: 1:30:00
 
 ## Vorraussetzungen
 

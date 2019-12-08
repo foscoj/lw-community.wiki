@@ -18,7 +18,7 @@ Der Transporter nimmt kann mehr Einheiten von geplünderten Rohstoffen aufnehmen
  * Fruro: 800
  * Gold: 0
 
-Lieferzeit:
+Lieferzeit: 5:00:00
 
 ## Vorraussetzungen
 
