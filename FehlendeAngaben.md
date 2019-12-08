@@ -13,8 +13,6 @@ jeweils Kosten, Bauzeit und Werte.
 ## Rassen
 
  * TW pro KKW für Terraner
- * Handelsposten Bonus für Xianer
- * Handelsposten Malus für Bugs?
 
 ## Gebäude
 
@@ -26,13 +24,9 @@ jeweils Vorraussetzungen
 
 ## Handelsposten - Schiffe
 
- * [Transporter](./HandelspostenSchiffeTransporter)
  * [Fury](./HandelspostenSchiffeFury)
- * [Last-War Fighter](./HandelspostenSchiffeLastWarFighter)
- * [Hornet](./HandelspostenSchiffeHornet)
  * [Last-War Bomber](./HandelspostenSchiffeLastWarBomber)
  * [Minotaurus](./HandelspostenSchiffeMinotaurus)
- * [Kolonisationsschiff](./HandelspostenSchiffeKolonisationsschiff)
 
 jeweils Kosten und Lieferzeit
 

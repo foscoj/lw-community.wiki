@@ -16,7 +16,7 @@ Bei der Produktion von Raumschiffen benötigen sie weniger wertvolle Rohstoffe, 
  * Schiffsantriebe Masse -40%
  * Handelszentrum Kosten +2,5%
  * Verteidigungsstation Kosten +20%
- * Handelsposten Kosten +??%
+ * Handelsposten Kosten +15%
 
 ### Spezialgebäude
 
