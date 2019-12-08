@@ -19,12 +19,19 @@ Um das Wiki zu editieren, ist nur ein GitHub-Account notwendig. Für Schreibrech
 
  * [konzeptionelle Probleme](./Probleme)
 
-## LW-Formelsammlung
+## nützliche Werkzeuge
+
+###LW-Formelsammlung
 <sub>von Vanitas</sub>
 
 Die [LW-Formelsammlung](https://github.com/foscoj/lw-community/raw/master/Formelsammlung/LW-Formelsammlung.xlsx) enthält Formeln für Konstruktionen, Forschungen, Rohstoffe und Flugzeiten.
 
-## Last War Manager
+### LW-Schiffsdesigner
+<sub>von Vanitas</sub>
+
+Mit dem [LW-Schiffdesigner](https://github.com/foscoj/lw-community/raw/master/Schiffsdesigner/LW-Schiffsdesigner.xlsm) kann man Schiffsdesign ausprobieren, ohne die nötigen Forschungen oder Gebäude erreicht zu haben.
+
+### Last War Manager
 
 [Last War Manager (LWM)](https://github.com/j0Shi82/last-war-manager) ist ein [Tampermonkey](https://tampermonkey.net/)-Script für Last-War. Es bietet sowohl visuelle als auch funktionelle Verbesserungen für das Benutzer-Interface.
 
