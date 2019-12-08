@@ -12,6 +12,7 @@ Um das Wiki zu editieren, ist nur ein GitHub-Account notwendig. Für Schreibrech
  * [Planetenklassen](./Planetenklassen)
  * [Raumschifffabrik - Komponenten](./RaumschifffabrikKomponenten)
  * [Handelsposten - Schiffe](./HandelspostenSchiffe)
+ * [Geheimdienstzentrum](./Geheimdienstzentrum)
 
 -> [Fehlende Angaben](./FehlendeAngaben)
 
