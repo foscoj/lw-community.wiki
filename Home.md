@@ -21,7 +21,7 @@ Um das Wiki zu editieren, ist nur ein GitHub-Account notwendig. Für Schreibrech
 
 ## nützliche Werkzeuge
 
-###LW-Formelsammlung
+### LW-Formelsammlung
 <sub>von Vanitas</sub>
 
 Die [LW-Formelsammlung](https://github.com/foscoj/lw-community/raw/master/Formelsammlung/LW-Formelsammlung.xlsx) enthält Formeln für Konstruktionen, Forschungen, Rohstoffe und Flugzeiten.
