@@ -57,7 +57,7 @@ Die Terraner ist die ausgeglichenste Rasse im Last-War Universum. Mit der Werkst
 ### Eigenschaften
 
  * ~~Kernkraftwerk ??TW~~
- * Baukosten Schiffe +5% (seit Beta5, vorher +15%)
+ * Produktionskosten Schiffe +5% (seit Beta5, vorher +15%)
  * Bauzeit Schiffe -35%
  * Raketen +10%
  * Plasma +10%
