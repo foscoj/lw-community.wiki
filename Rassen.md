@@ -38,7 +38,7 @@ Die Noberianer leben in einer technokratischen Gesellschaft und verfügen über 
  * Teleport +20%
  * Strahlen -20%
  * Schilde +15%
- * Verteidigungsstation Kosten -20%
+ * Verteidigungsstation Produktionskosten -20%
  * Handelposten Kosten +5%
 
 ### Spezialgebäude
