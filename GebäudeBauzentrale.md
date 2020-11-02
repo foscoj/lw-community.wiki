@@ -4,6 +4,6 @@ Die Bauzentrale ist das ausschlaggebende Gebäude für die Bauzeit von anderen G
 
 Benötigte Energie: 1
 
-Punkte: (n^2 * 5) / 10
+Punkte: (n^2) / 10
 
 Vorraussetzungen: keine
