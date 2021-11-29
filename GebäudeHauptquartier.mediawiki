@@ -1,0 +1,43 @@
+== Gebäude - Hauptquartier ==
+
+Das Hauptquartier ist eines der zentralsten Gebäude in Last-War.
+
+Die Hauptaufgabe besteht darin Bauplätze für neue Gebäude zur Verfügung zu stellen. Pro Stufe des Hauptquartiers kommen 15 Bauplätze hinzu, wobei ein Bauslot vom Hauptquartier selbst benutzt wird und somit nach dessen Fertigstellung 14 Plätze für andere Gebäude zur Verfügung stehen.
+
+=== Vorraussetzungen ===
+
+* keine
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*7/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>320*(n+1)+80</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>120*(n+1)+30</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+rowspan="2"|'''Bauzeit'''
+|<code>n<21</code>
+|<code>((3750*(n+1)*(n+1))-(11250*(n+1))+15000)/((bz*3)*(21-(n+1)))</code>
+|-
+|colspan="2"|<code>((3750*(n+1)*(n+1))-(11250*(n+1))+15000)/(bz)</code>
+|}
