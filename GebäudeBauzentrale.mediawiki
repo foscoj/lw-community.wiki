@@ -1,0 +1,41 @@
+== Gebäude - Bauzentrale ==
+
+Die Bauzentrale ist das ausschlaggebende Gebäude für die Bauzeit von anderen Gebäuden. Ein Ausbau der Bauzentrale verringert die Bauzeit von allen Gebäuden, sowie die Bauzeit eines zweiten Bauauftrages durch die Forschung multiples Bauen.
+
+=== Voraussetzungen ===
+
+* keine
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)+5)/10</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>240*(n+1)+60</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>120*(n+1)+30</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Bauzeit'''
+|<code>n<10</code>
+|<code>((bz+1+1)/2)*3600</code>
+|-
+|colspan="2"|<code>6*3600</code>
+|}

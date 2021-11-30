@@ -1,0 +1,40 @@
+== Gebäude - Raumschiff Fabrik ==
+
+Der Bau einer Raumschiff Fabrik gibt die Möglichkeit den Weltraum zu erkunden und zu erobern. Es können Sonden, Drohnen und Schiffe produziert werden. Mit dem Ausbau ist es möglich schneller und mächtigere Schiffe zu produzieren.
+
+=== Voraussetzungen ===
+
+* Spionage 1
+* Schiffskonstruktion 1
+* Signalübertragung 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>4</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*50/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>4000*(1+(n+1)*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>350*(1+(n+1)*0.8)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>3000*(1+(n+1)*0.8)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*15))*3600</code>
+|}

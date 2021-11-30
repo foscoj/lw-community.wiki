@@ -1,0 +1,40 @@
+== Gebäude - Handelsposten ==
+
+Der Handelsposten gibt die Möglichkeit Schiffe vom Händler zu erwerben. Diese werden sicher und schnellst möglichst zugestellt.
+
+=== Voraussetzungen ===
+
+* Ionisation 1
+* Spionagestation 1
+* Interstellarer Handel 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>4</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*80/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>7200*(1+n*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>1000*(1+n*0.8)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>5400*(1+n*0.8)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*12))*3600</code>
+|}

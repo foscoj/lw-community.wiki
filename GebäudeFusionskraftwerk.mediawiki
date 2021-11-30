@@ -1,0 +1,57 @@
+== Gebäude - Fusionskraftwerk ==
+
+Ein Fusionskraftwerk ist die effizienteste Methode um einen Planeten mit Energie zu versorgen. Jeder Ausbau stellt 100 TW zusätzlich zur Verfügung.
+
+=== Voraussetzungen ===
+
+* Verbrennungstechnik 2
+* Kernkraftwerk 10
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*100/(n+1))</code>
+|-
+|rowspan="2"|'''Roheisen'''
+|<code>n=1</code>
+|<code>25000</code>
+|-
+|colspan="2"|<code>(n+1)*20000+25000</code>
+|-
+|rowspan="2"|'''Kristall'''
+|<code>n=1</code>
+|<code>40000</code>
+|-
+|colspan="2"|<code>(n+1)*32000+40000</code>
+|-
+|rowspan="2"|'''Frubin'''
+|<code>n=1</code>
+|<code>20000</code>
+|-
+|colspan="2"|<code>(n+1)*16000+20000</code>
+|-
+|rowspan="2"|'''Orizin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Frurozin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Gold'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*3))*3600</code>
+|}

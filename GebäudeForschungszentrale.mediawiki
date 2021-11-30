@@ -1,0 +1,38 @@
+== Gebäude - Forschungszentrale ==
+
+Die Forschungszentrale bildet die Grundlage zum durchführen jeglicher Forschung. Je weiter sie ausgebaut ist, desto mehr Forschungen werden freigeschaltet und desto schneller kann man bestehende Forschungen durchführen.
+
+=== Voraussetzungen ===
+
+* Hauptquartier 3
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*12/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>400*(1+(n+1)*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>100*(1+(n+1)*0.8)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>100*(1+(n+1)*0.8)</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*10))*3600</code>
+|}

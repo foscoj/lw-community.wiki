@@ -1,0 +1,57 @@
+== Gebäude - Werkstatt ==
+
+Mit diesem Spezialgebäude können die Terraner ihre bereits gebauten Schiffe aufrüsten.
+
+=== Voraussetzungen ===
+
+* Raumschiff-Fabrik 1
+* Schiffskonstruktion 6
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>5</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((2*(n+1))^(2)+(10*(n+1)))</code>
+|-
+|rowspan="2"|'''Roheisen'''
+|<code>n=1</code>
+|<code>12000</code>
+|-
+|colspan="2"|<code>(n+1)*9600+12000</code>
+|-
+|rowspan="2"|'''Kristall'''
+|<code>n=1</code>
+|<code>4000</code>
+|-
+|colspan="2"|<code>(n+1)*3200+4000</code>
+|-
+|rowspan="2"|'''Frubin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Orizin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Frurozin'''
+|<code>n=1</code>
+|<code>5000</code>
+|-
+|colspan="2"|<code>(n+1)*4000+5000</code>
+|-
+|rowspan="2"|'''Gold'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>((((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*5))*3600) / 4</code>
+|}

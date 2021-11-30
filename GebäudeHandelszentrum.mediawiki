@@ -1,0 +1,39 @@
+== Gebäude - Handelszentrum ==
+
+Das Handelszentrum ermöglicht es mit anderen Spielern einen Rohstoffhandel zu betreiben. Jeder Ausbau verringert die Handelsgebühren.
+
+=== Voraussetzungen ===
+
+* Kernkraftwerk 10
+* Interstellarer Handel 5
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>8</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*40/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>6000*(2)^(n/2)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>2250*(2)^(n/2)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>3250*(2)^(n/2)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*4))*3600</code>
+|}

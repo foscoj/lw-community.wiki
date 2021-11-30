@@ -1,0 +1,58 @@
+== Gebäude - Geheimdienstzentrum ==
+
+No description
+
+=== Voraussetzungen ===
+
+* Hauptquartier 10
+* Kernkraftwerk 5
+* Taktische Kriegsführung 6
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>4</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((2*(n+1))^(2)+(10*(n+1)))</code>
+|-
+|rowspan="2"|'''Roheisen'''
+|<code>n=1</code>
+|<code>8000</code>
+|-
+|colspan="2"|<code>(n+1)*6400+8000</code>
+|-
+|rowspan="2"|'''Kristall'''
+|<code>n=1</code>
+|<code>4000</code>
+|-
+|colspan="2"|<code>(n+1)*3200+4000</code>
+|-
+|rowspan="2"|'''Frubin'''
+|<code>n=1</code>
+|<code>12000</code>
+|-
+|colspan="2"|<code>(n+1)*9600+12000</code>
+|-
+|rowspan="2"|'''Orizin'''
+|<code>n=1</code>
+|<code>4000</code>
+|-
+|colspan="2"|<code>(n+1)*3200+4000</code>
+|-
+|rowspan="2"|'''Frurozin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Gold'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>((((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*5))*3600) / 4</code>
+|}

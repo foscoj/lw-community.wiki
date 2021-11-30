@@ -1,0 +1,41 @@
+== Gebäude - Hohe Akademie ==
+
+Die Hohe Akademie dient der Ausbildung ihrer Flottenkommandanten und Truppen und ermöglicht die Produktion von Trägerdecks.
+
+=== Voraussetzungen ===
+
+* Forschungszentrale 10
+* Spionagestation 10
+* Raumschiff Fabrik 10
+* Hauptquartier 15
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>5</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*30/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>9000*(1+(n+1)*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>12000*(1+(n+1)*0.8)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>7000*(1+(n+1)*0.8)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>5000*(1+(n+1)*0.8)</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*18))*3600</code>
+|}

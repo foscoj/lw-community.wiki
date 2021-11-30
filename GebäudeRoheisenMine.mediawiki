@@ -1,0 +1,41 @@
+== Gebäude - Roheisen Mine ==
+
+Die Roheisen Mine dient der Förderung von Roheisen. Er ist eines der wichtigsten Rohstoffe in Last-War.
+
+=== Voraussetzungen ===
+
+* keine
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>(n*100/25)^(2)+100</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>(n*64/25)^(2)+64</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>(n*30/25)^(2)+30</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Bauzeit'''
+|<code>n<21</code>
+|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*75*(21-(n+1))))*3600</code>
+|-
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*35))*3600</code>
+|}

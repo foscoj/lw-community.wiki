@@ -1,0 +1,57 @@
+== Gebäude - Bank ==
+
+Die Bank dient zum sicheren lagern von Rohstoffen und wirft unter gewissen Umständen auch gute Zinsen ab. Die eingezahlten Rohstoffe werden einmal am Tag gutgeschrieben.
+
+=== Voraussetzungen ===
+
+* Hauptquartier 3
+* Interstellarer Handel 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>5</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*35/(n+1))</code>
+|-
+|rowspan="2"|'''Roheisen'''
+|<code>n=1</code>
+|<code>4500</code>
+|-
+|colspan="2"|<code>12656.25*(n+1)^(2)+4500</code>
+|-
+|rowspan="2"|'''Kristall'''
+|<code>n=1</code>
+|<code>2000</code>
+|-
+|colspan="2"|<code>2500*(n+1)^(2)+2000</code>
+|-
+|rowspan="2"|'''Frubin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Orizin'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|rowspan="2"|'''Frurozin'''
+|<code>n=1</code>
+|<code>3500</code>
+|-
+|colspan="2"|<code>7656.25*(n+1)^(2)+3500</code>
+|-
+|rowspan="2"|'''Gold'''
+|<code>n=1</code>
+|<code>0</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*8))*3600</code>
+|}

@@ -1,0 +1,38 @@
+== Gebäude - Spionagestation ==
+
+Die Spionagestation ist für den Erfolg an Spionageaktionen gegenüber Feinden maßgeblich verantwortlich. Je höher sie ausgebaut ist, umso größer ist die Chance den Gegner erfolgreich auszuspionieren.
+
+=== Voraussetzungen ===
+
+* Spionage 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>2</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*10/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>750*(1+(n+1)*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>500*(1+(n+1)*0.8)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*22))*3600</code>
+|}

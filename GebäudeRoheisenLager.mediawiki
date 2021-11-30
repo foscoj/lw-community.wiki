@@ -1,0 +1,38 @@
+== Gebäude - Roheisen Lager ==
+
+Das Roheisen Lager dient zum lagern von Roheisen. Jeder Ausbau erhöht die Lagerkapazität.
+
+=== Voraussetzungen ===
+
+* Roheisen Mine 3
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>((n+1)*400/20)^(2)+400</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>((n+1)*300/20)^(2)+300</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>((n+1)*140/20)^(2)+140</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*80))*3600</code>
+|}

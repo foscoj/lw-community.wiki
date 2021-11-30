@@ -1,0 +1,39 @@
+== Gebäude - Verteidigungsstation ==
+
+Die Verteidigungsstation macht es möglich den Planeten gegen Angreifer abzuwehren. Jeder Ausbau erhöht die Möglichkeit größere Verteidigungswaffen zu installieren und außerdem wird die Bauzeit verkürzt.
+
+=== Voraussetzungen ===
+
+* Spionagestation 1
+* Hauptquartier 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>3</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*50/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>3250*(1+(n+1)*0.8)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>250*(1+(n+1)*0.8)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>2000*(1+(n+1)*0.8)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*28))*3600</code>
+|}

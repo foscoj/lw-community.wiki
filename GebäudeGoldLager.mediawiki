@@ -1,0 +1,38 @@
+== Gebäude - Gold Lager ==
+
+Das Gold Lager dient zum lagern von Gold. Jeder Ausbau erhöht die Lagerkapazität.
+
+=== Voraussetzungen ===
+
+* Hauptquartier 3
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>1</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>((n+1)*25/1)^(2)+500</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>((n+1)*17.5/1)^(2)+350</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>((n+1)*7.5/1)^(2)+150</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*50))*3600</code>
+|}

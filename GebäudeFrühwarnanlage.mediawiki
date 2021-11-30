@@ -1,0 +1,38 @@
+== Gebäude - Frühwarnanlage ==
+
+Die Frühwarnanlage macht es möglich ankommende Schiffe früher zu erkennen und erhöht die Zeit eventuelle Gegenmaßnahmen zu ergreifen.
+
+=== Voraussetzungen ===
+
+* Signalübertragung 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Energie'''
+|colspan="2"|<code>2</code>
+|-
+|'''Punkte'''
+|colspan="2"|<code>((n+1)*(n+1)*15/(n+1))</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>502*(n+1)*(n+1)+560</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>1024*(n+1)*(n+1)+800</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>1296*(n+1)*(n+1)+900</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Bauzeit'''
+|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*45))*3600</code>
+|}
