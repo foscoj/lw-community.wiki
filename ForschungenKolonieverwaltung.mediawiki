@@ -27,8 +27,11 @@ Die Kolonieverwaltung wird benötigt, um die Ordnung auf abgelegenen Kolonien Ih
 |'''Frurozin'''
 |colspan="2"|<code>10750*n**2 + 32250</code>
 |-
-|'''Gold'''
-|colspan="2"|<code>12500*n**2 + 37500</code>
+|rowspan="2"|'''Gold'''
+|<code>n>=4</code>
+|<code>12500*n**2 + 37500</code>
+|-
+|colspan="2"|<code>0</code>
 |-
 |'''Forschungszeit'''
 |colspan="2"|<code>1125000*n/fz</code>
