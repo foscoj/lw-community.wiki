@@ -13,13 +13,13 @@ Der Frubin Sammler dient der Gewinnung von Frubin. Dieses wird vor allem in der 
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*3/(n+1))</code>
+|colspan="2"|<code>3*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>(n*80/25)^(2)+80</code>
+|colspan="2"|<code>(n - 16/5)**2 + 80</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>(n*64/25)^(2)+64</code>
+|colspan="2"|<code>(n - 64/25)**2 + 64</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -35,7 +35,7 @@ Der Frubin Sammler dient der Gewinnung von Frubin. Dieses wird vor allem in der 
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<21</code>
-|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*70*(21-(n+1))))*3600</code>
+|<code>360*(50*n**2/9 - 50*n/9 + 100/9)/(7*bz*(21 - n))</code>
 |-
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*27))*3600</code>
+|colspan="2"|<code>400*(50*n**2/9 - 50*n/9 + 100/9)/(3*bz)</code>
 |}

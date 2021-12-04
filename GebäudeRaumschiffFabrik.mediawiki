@@ -15,13 +15,13 @@ Der Bau einer Raumschiff Fabrik gibt die Möglichkeit den Weltraum zu erkunden u
 |colspan="2"|<code>4</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*50/(n+1))</code>
+|colspan="2"|<code>50*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>4000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>3200*n + 4000</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>350*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>280*n + 350</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -30,11 +30,11 @@ Der Bau einer Raumschiff Fabrik gibt die Möglichkeit den Weltraum zu erkunden u
 |colspan="2"|<code>0</code>
 |-
 |'''Frurozin'''
-|colspan="2"|<code>3000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>2400*n + 3000</code>
 |-
 |'''Gold'''
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*15))*3600</code>
+|colspan="2"|<code>240*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

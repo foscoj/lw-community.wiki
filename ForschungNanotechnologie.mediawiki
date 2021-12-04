@@ -1,0 +1,35 @@
+== Forschung - Nanotechnologie ==
+
+Die Nanotechnologie ermöglicht es jeden beliebigen Festkörper aus Carbon Nanotubes zu formen. So können hochwertige und leichte Panzerungen aus Carbon hergestellt und die Schiffe angepasst werden. Spezialisierung Carbon +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 5
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>35*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>5000*2**n/(n + 1)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>5000*2**n/(n + 1)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>180000*n/fz</code>
+|}

@@ -1,0 +1,36 @@
+== Forschung - Nano Synthese ==
+
+In der Welt der kleinsten Teilchen gibt es unvorstellbare Möglichkeiten zur Manipulation. Die Nano Synthese ermöglicht die Produktion kleinster Roboter, die ihre Aufgaben schnell und präzise durchführen, den Aufbau von komplexen Strukturen und die Herstellung von superharten Substanzen. Spezialisierung Carbon +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 25
+* nanotechnologie 7
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>30*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>8750*n**2 + 26250</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>8750*n**2 + 26250</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>414000*n/fz</code>
+|}

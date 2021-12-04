@@ -14,19 +14,19 @@ Mit diesem Gebäude können die Terraner ihre Schiffe recyceln. Dabei erhalten s
 |colspan="2"|<code>5</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((2*(n+1))^(2)+(10*(n+1)))</code>
+|colspan="2"|<code>10*lvlRecyclingAnlage + (2*lvlRecyclingAnlage + 2)**2 + 10</code>
 |-
 |rowspan="2"|'''Roheisen'''
 |<code>n=1</code>
 |<code>8000</code>
 |-
-|colspan="2"|<code>(n+1)*6400+8000</code>
+|colspan="2"|<code>6400*n + 8000</code>
 |-
 |rowspan="2"|'''Kristall'''
 |<code>n=1</code>
 |<code>2500</code>
 |-
-|colspan="2"|<code>(n+1)*2000+2500</code>
+|colspan="2"|<code>2000*n + 2500</code>
 |-
 |rowspan="2"|'''Frubin'''
 |<code>n=1</code>
@@ -44,7 +44,7 @@ Mit diesem Gebäude können die Terraner ihre Schiffe recyceln. Dabei erhalten s
 |<code>n=1</code>
 |<code>4000</code>
 |-
-|colspan="2"|<code>(n+1)*3200+4000</code>
+|colspan="2"|<code>3200*n + 4000</code>
 |-
 |rowspan="2"|'''Gold'''
 |<code>n=1</code>
@@ -53,5 +53,5 @@ Mit diesem Gebäude können die Terraner ihre Schiffe recyceln. Dabei erhalten s
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>((((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*5))*3600) / 4</code>
+|colspan="2"|<code>180*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

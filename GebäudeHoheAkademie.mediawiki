@@ -16,19 +16,19 @@ Die Hohe Akademie dient der Ausbildung ihrer Flottenkommandanten und Truppen und
 |colspan="2"|<code>5</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*30/(n+1))</code>
+|colspan="2"|<code>30*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>9000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>7200*n + 9000</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>12000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>9600*n + 12000</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>7000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>5600*n + 7000</code>
 |-
 |'''Orizin'''
-|colspan="2"|<code>5000*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>4000*n + 5000</code>
 |-
 |'''Frurozin'''
 |colspan="2"|<code>0</code>
@@ -37,5 +37,5 @@ Die Hohe Akademie dient der Ausbildung ihrer Flottenkommandanten und Truppen und
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*18))*3600</code>
+|colspan="2"|<code>200*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

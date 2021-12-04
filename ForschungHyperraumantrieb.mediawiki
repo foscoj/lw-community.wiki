@@ -1,0 +1,37 @@
+== Forschung - Hyperraumantrieb ==
+
+Dieser leistungsfähige Antrieb ermöglicht schnelle Flüge innerhalb einer Galaxie und sogar über deren Grenzen hinaus. Innerhalb eines Systems kann der Hyperraumantrieb nicht eingesetzt werden. Jede Ausbaustufe verbessert die Geschwindigkeit des Hyperraumantriebes.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 20
+* ionisation 9
+* verbrennungstechnik 5
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>18*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>20000*2**(n - 1/2)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>20000*2**(n - 1/2)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>60000*2**(n - 1/2)</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>40000*2**(n - 1/2)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>171000*n/fz</code>
+|}

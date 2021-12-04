@@ -1,0 +1,36 @@
+== Forschung - Nukleartriebwerke ==
+
+Ermöglicht die Produktion von einfachen Antrieben für den effektiven systeminternen Gebrauch. Flüge über längere Distanzen dauern sehr lange und sind eher unüblich. Jede Ausbaustufe erhöht die Geschwindigkeit der nuklear-thermischen Triebwerke.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+* verbrennungstechnik 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>10*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>560*2**(n - 1/2)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>1800*2**(n - 1/2)</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>750*2**(n - 1/2)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>63000*n/fz</code>
+|}

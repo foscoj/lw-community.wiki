@@ -1,0 +1,35 @@
+== Forschung - Signalübertragung ==
+
+Die Erforschung der Signalübertragung wird zur Konstruktion von Frühwarnanlagen oder Langstreckenkommunikation benötigt. Je höher die Ausbaustufe der Signalübertragung ist, desto früher können feindliche Flotten, die sich ihrem Planeten nähern von der Frühwarnanlage entdeckt werden.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>5*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>150*2**n/(n + 1)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>350*2**n/(n + 1)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>6300*n/fz</code>
+|}

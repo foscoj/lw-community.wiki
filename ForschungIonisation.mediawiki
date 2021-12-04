@@ -1,0 +1,35 @@
+== Forschung - Ionisation ==
+
+Die Forschung der Ionisation ermöglicht die Produktion von ersten einfachen aber leistungsfähigen Antrieben für kleine Flugkörper sowie simple Plasmawaffen. Spezialisierung Plasma +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>9*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>250*2**n/(n + 1)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>450*2**n/(n + 1)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>37800*n/fz</code>
+|}

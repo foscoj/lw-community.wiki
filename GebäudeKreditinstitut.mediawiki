@@ -13,19 +13,19 @@ No description
 |colspan="2"|<code>6</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((2*(n+1))^(2)+(10*(n+1)))</code>
+|colspan="2"|<code>10*lvlKreditinstitut + (2*lvlKreditinstitut + 2)**2 + 10</code>
 |-
 |rowspan="2"|'''Roheisen'''
 |<code>n=1</code>
 |<code>30000</code>
 |-
-|colspan="2"|<code>(n+1)*24000+30000</code>
+|colspan="2"|<code>24000*n + 30000</code>
 |-
 |rowspan="2"|'''Kristall'''
 |<code>n=1</code>
 |<code>25000</code>
 |-
-|colspan="2"|<code>(n+1)*20000+25000</code>
+|colspan="2"|<code>20000*n + 25000</code>
 |-
 |rowspan="2"|'''Frubin'''
 |<code>n=1</code>
@@ -37,7 +37,7 @@ No description
 |<code>n=1</code>
 |<code>7000</code>
 |-
-|colspan="2"|<code>(n+1)*5600+7000</code>
+|colspan="2"|<code>5600*n + 7000</code>
 |-
 |rowspan="2"|'''Frurozin'''
 |<code>n=1</code>
@@ -52,5 +52,5 @@ No description
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>((((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*5))*3600) / 4</code>
+|colspan="2"|<code>180*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

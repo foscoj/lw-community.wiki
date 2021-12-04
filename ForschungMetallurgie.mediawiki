@@ -1,0 +1,35 @@
+== Forschung - Metallurgie ==
+
+Die Metallurgie beschäftigt sich mit der Herstellung von Legierungen zur Panzerung von Raumschiffen. Die Forschung ermöglicht je nach Stufe den Bau von verschieden starken Metallpanzerungen für Raumschiffe. Spezialisierung Metall +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>15*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>5000*2**n/(n + 1)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>1500*2**n/(n + 1)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>135000*n/fz</code>
+|}

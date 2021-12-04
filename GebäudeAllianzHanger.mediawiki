@@ -15,26 +15,26 @@ Der Allianzhangar dient zum stationieren eigener Flotten auf den Planeten andere
 |colspan="2"|<code>7</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*70/(n+1))</code>
+|colspan="2"|<code>70*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>12000*n+15000</code>
+|colspan="2"|<code>12000*n + 14999</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>7200*n+9000</code>
+|colspan="2"|<code>7200*n + 8999</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>5600*n+7000</code>
+|colspan="2"|<code>5600*n + 6999</code>
 |-
 |'''Orizin'''
-|colspan="2"|<code>6400*n+8000</code>
+|colspan="2"|<code>6400*n + 7999</code>
 |-
 |'''Frurozin'''
-|colspan="2"|<code>12000*n+15000</code>
+|colspan="2"|<code>12000*n + 14999</code>
 |-
 |'''Gold'''
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*7))*3600</code>
+|colspan="2"|<code>3600*(50*n**2/9 - 50*n/9 + 100/9)/(7*bz)</code>
 |}

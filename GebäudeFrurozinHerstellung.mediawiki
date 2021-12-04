@@ -15,16 +15,16 @@ Die Frurozin Herstellung dient zur Herstellung von Frurozin. Frurozin ist der Tr
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*4/(n+1))</code>
+|colspan="2"|<code>4*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>((n+1)*75/25)^(2)+70</code>
+|colspan="2"|<code>9*n**2 + 70</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>((n+1)*48/25)^(2)+48</code>
+|colspan="2"|<code>2304*n**2/625 + 48</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>((n+1)*60/25)^(2)+60</code>
+|colspan="2"|<code>144*n**2/25 + 60</code>
 |-
 |'''Orizin'''
 |colspan="2"|<code>0</code>
@@ -37,7 +37,7 @@ Die Frurozin Herstellung dient zur Herstellung von Frurozin. Frurozin ist der Tr
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<21</code>
-|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*50*(21-(n+1))))*3600</code>
+|<code>72*(50*n**2/9 - 50*n/9 + 100/9)/(bz*(21 - n))</code>
 |-
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*22))*3600</code>
+|colspan="2"|<code>1800*(50*n**2/9 - 50*n/9 + 100/9)/(11*bz)</code>
 |}

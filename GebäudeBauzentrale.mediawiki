@@ -13,13 +13,13 @@ Die Bauzentrale ist das ausschlaggebende Gebäude für die Bauzeit von anderen G
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)+5)/10</code>
+|colspan="2"|<code>n**2/10 + 1/2</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>240*(n+1)+60</code>
+|colspan="2"|<code>240*n + 60</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>120*(n+1)+30</code>
+|colspan="2"|<code>120*n + 30</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -35,7 +35,7 @@ Die Bauzentrale ist das ausschlaggebende Gebäude für die Bauzeit von anderen G
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<10</code>
-|<code>((bz+1+1)/2)*3600</code>
+|<code>1800*bz + 3600</code>
 |-
-|colspan="2"|<code>6*3600</code>
+|colspan="2"|<code>21600</code>
 |}

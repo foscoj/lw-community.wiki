@@ -13,16 +13,16 @@ Mit der Spionageabwehr können feindliche Spionageaktionen abgewehrt werden. Jed
 |colspan="2"|<code>2</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*35/(n+1))</code>
+|colspan="2"|<code>35*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>750*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>600*n + 750</code>
 |-
 |'''Kristall'''
 |colspan="2"|<code>0</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>500*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>400*n + 500</code>
 |-
 |'''Orizin'''
 |colspan="2"|<code>0</code>
@@ -34,5 +34,5 @@ Mit der Spionageabwehr können feindliche Spionageaktionen abgewehrt werden. Jed
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*40))*3600</code>
+|colspan="2"|<code>90*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

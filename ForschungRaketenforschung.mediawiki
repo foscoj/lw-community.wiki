@@ -1,0 +1,36 @@
+== Forschung - Raketenforschung ==
+
+Die Raketenforschung befasst sich mit der Konstruktion von Raketen und Torpedos mit verschiedenen Sprengköpfen. Je nach Ausbaustufe können verschiedene Arten von Raketen gebaut werden. Spezialisierung Raketen +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 20
+* verbrennungstechnik 8
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>13*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>2500*2**n + 7500</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>12500*2**n + 37500</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>4500*2**n + 13500</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>342000*n/fz</code>
+|}

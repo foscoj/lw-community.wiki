@@ -1,0 +1,35 @@
+== Forschung - Verbrennungstechnik ==
+
+Die Forschung der Verbrennungstechnik bildet die Grundlage für die Konstruktion von Raketen und Antrieben auf Verbrennungsbasis. Spezialisierung Raketen +5 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>19*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>1500*2**n/(n + 1)</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>840*2**n/(n + 1)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>71250*n/fz</code>
+|}

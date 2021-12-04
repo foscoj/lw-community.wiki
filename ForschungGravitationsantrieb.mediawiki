@@ -1,0 +1,37 @@
+== Forschung - Gravitationsantrieb ==
+
+Über diese machtvolle Antriebstechnologie ist nur wenig bekannt. Sie ist nur den mächtigsten aller Welten vorbehalten. Der Gravitationsantrieb ist sehr aufwendig und verbraucht massenweise Energie und kann daher auch nur auf wenigen Schiffen eingesetzt werden, dafür ist es mit ihm möglich in enormer Geschwindigkeit das Universum zu durchstreifen und überraschend zuzuschlagen.
+
+=== Voraussetzungen ===
+
+* hochtechnologie 6
+* hyperraumantrieb 5
+* forschungszentrale 40
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>50*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>300000</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>200000</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>300000</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>400000</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>100000</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>2700000*n/fz</code>
+|}

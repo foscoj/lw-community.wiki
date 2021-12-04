@@ -13,13 +13,13 @@ Das Kernkraftwerk erzeugt die nötige Energie, die die Gebäude und die Minen au
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*20/(n+1))</code>
+|colspan="2"|<code>20*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>150*(1+n*0.8)</code>
+|colspan="2"|<code>150*n + 30</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>500*(1+n*0.8)</code>
+|colspan="2"|<code>500*n + 100</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -34,5 +34,5 @@ Das Kernkraftwerk erzeugt die nötige Energie, die die Gebäude und die Minen au
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>((((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*5))*3600) / 4</code>
+|colspan="2"|<code>180*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

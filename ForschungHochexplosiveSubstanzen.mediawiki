@@ -1,0 +1,36 @@
+== Forschung - Hochexplosive Substanzen ==
+
+Dieser Forschungszweig beschäftigt sich mit der Entwicklung und synthetischen Herstellung von Sprengstoffen die bei chemischer Reaktion gewaltige Explosionen hervorrufen. Hochexplosive Sprengköpfe stellen eine Möglichkeit dar, Raketen zu verbessern, bei der vor allem gut ausgebaute Kommandozentralen nötig sind. Spezialisierung Hochexplosiv +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* verbrennungstechnik 5
+* forschungszentrale 10
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>4*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>3250*n**2 + 9750</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>1000*n**2 + 3000</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>450000*n/fz</code>
+|}

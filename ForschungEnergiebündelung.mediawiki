@@ -1,0 +1,35 @@
+== Forschung - Energiebündelung ==
+
+Energiebündelung stellt die Grundlage für die Konstruktion von Strahlenwaffen und Energieschilden dar. Spezialisierungen Strahlen +10, Schilde +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>8*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>1750*2**(n/2 - 1/2)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>2000*2**(n/2 - 1/2)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>9900*n/fz</code>
+|}

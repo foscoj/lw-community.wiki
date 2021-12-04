@@ -13,19 +13,19 @@ Die Roheisen Mine dient der Förderung von Roheisen. Er ist eines der wichtigste
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|colspan="2"|<code>2*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>(n*100/25)^(2)+100</code>
+|colspan="2"|<code>(n - 4)**2 + 100</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>(n*64/25)^(2)+64</code>
+|colspan="2"|<code>(n - 64/25)**2 + 64</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
 |-
 |'''Orizin'''
-|colspan="2"|<code>(n*30/25)^(2)+30</code>
+|colspan="2"|<code>(n - 6/5)**2 + 30</code>
 |-
 |'''Frurozin'''
 |colspan="2"|<code>0</code>
@@ -35,7 +35,7 @@ Die Roheisen Mine dient der Förderung von Roheisen. Er ist eines der wichtigste
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<21</code>
-|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*75*(21-(n+1))))*3600</code>
+|<code>48*(50*n**2/9 - 50*n/9 + 100/9)/(bz*(21 - n))</code>
 |-
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*35))*3600</code>
+|colspan="2"|<code>720*(50*n**2/9 - 50*n/9 + 100/9)/(7*bz)</code>
 |}

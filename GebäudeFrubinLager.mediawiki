@@ -13,16 +13,16 @@ Das Frubin Lager dient zum lagern von Frubin. Jeder Ausbau erhöht die Lagerkapa
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|colspan="2"|<code>2*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>((n+1)*350/20)^(2)+350</code>
+|colspan="2"|<code>1225*n**2/4 + 350</code>
 |-
 |'''Kristall'''
 |colspan="2"|<code>0</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>((n+1)*350/20)^(2)+350</code>
+|colspan="2"|<code>1225*n**2/4 + 350</code>
 |-
 |'''Orizin'''
 |colspan="2"|<code>0</code>
@@ -34,5 +34,5 @@ Das Frubin Lager dient zum lagern von Frubin. Jeder Ausbau erhöht die Lagerkapa
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*76))*3600</code>
+|colspan="2"|<code>900*(50*n**2/9 - 50*n/9 + 100/9)/(19*bz)</code>
 |}

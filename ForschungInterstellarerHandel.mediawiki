@@ -1,0 +1,36 @@
+== Forschung - Interstellarer Handel ==
+
+Diese Technologie stellt die Grundlage des interstellaren Handels dar. Mit der Erforschung wird es möglich mit anderen Spielern zu handeln. Eine Weiterentwicklung dieser Forschung reduziert Handelskosten und erhöht die Zinsen in der Bank.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 1
+* spionage 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>15*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>2500*2**n/(n + 1)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>33000*n/fz</code>
+|}

@@ -1,0 +1,35 @@
+== Forschung - Ladedocks ==
+
+Die Gerüste der Raumschiffe sind Grundsätzlich nicht für den Transport von Rohstoffen gedacht. Wenn man Ressourcen auf Raumschiffe laden möchte, benötigt man einen eigenen Laderaum. Solche Gütercontainer sind in verschiedenen Kapazitäten erhältlich und können in jedes Schiff eingebaut werden. Spezialisierung Fracht + 10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>5*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>150*n**2 + 450</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>65*n**2 + 195</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>8100*n/fz</code>
+|}

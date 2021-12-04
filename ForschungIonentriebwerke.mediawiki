@@ -1,0 +1,36 @@
+== Forschung - Ionentriebwerke ==
+
+Diese leichten Triebwerke verleihen den Schiffen eine höhere Reichweite über die Grenzen eines Systems hinaus. Für Flüge innerhalb eines Systems sind diese Triebwerke auf Grund ihrer langen Beschleunigungsphase nur wenig geeignet. Es sind keine Hyperraumsprünge möglich. Jede Ausbaustufe erhöht die Geschwindigkeit der Ionentriebwerke.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 2
+* ionisation 3
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>12*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>2100*2**(n - 1/2)</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>1300*2**(n - 1/2)</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>72000*n/fz</code>
+|}

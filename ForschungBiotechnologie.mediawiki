@@ -1,0 +1,36 @@
+== Forschung - Biotechnologie ==
+
+Dieser Forschungszweig befasst sich mit allen Formen der biologischen Kriegsführung. Biochemische Sprengköpfe stellen eine Möglichkeit dar, Raketen zu verbessern, bei der vor allem gut ausgebaute Forschungszentren nötig sind. Spezialisierung Biologisch +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* ionisation 7
+* forschungszentrale 15
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>10*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>2500*n**2 + 7500</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>3750*n**2 + 11250</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>360000*n/fz</code>
+|}

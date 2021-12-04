@@ -1,0 +1,35 @@
+== Forschung - Hochtechnologie ==
+
+In diesem Forschungszweig sind alle bahnbrechenden Entwicklungen, die Grundlage für die mächtigsten Waffen und Technologien sind, zusammengefasst. Spezialisierung Teleport +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 20
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>6*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>1250*n**2 + 3750</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>5000*n**2 + 15000</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>3000*n**2 + 9000</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>288000*n/fz</code>
+|}

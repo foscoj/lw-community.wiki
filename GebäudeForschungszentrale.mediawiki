@@ -13,19 +13,19 @@ Die Forschungszentrale bildet die Grundlage zum durchführen jeglicher Forschung
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*12/(n+1))</code>
+|colspan="2"|<code>12*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>400*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>320*n + 400</code>
 |-
 |'''Kristall'''
 |colspan="2"|<code>0</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>100*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>80*n + 100</code>
 |-
 |'''Orizin'''
-|colspan="2"|<code>100*(1+(n+1)*0.8)</code>
+|colspan="2"|<code>80*n + 100</code>
 |-
 |'''Frurozin'''
 |colspan="2"|<code>0</code>
@@ -34,5 +34,5 @@ Die Forschungszentrale bildet die Grundlage zum durchführen jeglicher Forschung
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*10))*3600</code>
+|colspan="2"|<code>360*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

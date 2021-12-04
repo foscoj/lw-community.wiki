@@ -13,26 +13,26 @@ Das Kristall Lager dient zum lagern von Kristall. Jeder Ausbau erhöht die Lager
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*2/(n+1))</code>
+|colspan="2"|<code>2*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>((n+1)*350/20)^(2)+350</code>
+|colspan="2"|<code>1225*n**2/4 + 350</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>((n+1)*150/20)^(2)+150</code>
+|colspan="2"|<code>225*n**2/4 + 150</code>
 |-
 |'''Frubin'''
-|colspan="2"|<code>((n+1)*300/20)^(2)+300</code>
+|colspan="2"|<code>225*n**2 + 300</code>
 |-
 |'''Orizin'''
 |colspan="2"|<code>0</code>
 |-
 |'''Frurozin'''
-|colspan="2"|<code>((n+1)*80/20)^(2)+80</code>
+|colspan="2"|<code>16*n**2 + 80</code>
 |-
 |'''Gold'''
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*78))*3600</code>
+|colspan="2"|<code>600*(50*n**2/9 - 50*n/9 + 100/9)/(13*bz)</code>
 |}

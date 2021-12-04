@@ -1,0 +1,36 @@
+== Forschung - Erweiterte Legierungen ==
+
+Diese Technologie befasst sich mit der Herstellung von superharten Metalllegierungen die selbst sehr hohen Temperaturen und heftigen Erschütterungen Stand halten. Spezialisierung Metall +10 pro Stufe
+
+=== Voraussetzungen ===
+
+* metallurgie 8
+* forschungszentrale 12
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>7*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>7500*n**2 + 22500</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>3000*n**2 + 9000</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>207000*n/fz</code>
+|}

@@ -1,0 +1,38 @@
+== Forschung - Tarntechnologie ==
+
+Durch diese hinterhältige Technologie ist es möglich fliegende Schiffe zu verbergen, und somit vernichtende Überraschungsangriffe auf feindliche Planeten zu fliegen. Je höher die Ausbaustufe der Tarntechnologie ist, desto länger kann die angreifende Flotte unentdeckt bleiben.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 15
+* spionage 15
+* erweitertespionage 5
+* signalubertragung 5
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>75*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>4500*n**2 + 13500</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>1500*n**2 + 4500</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>153000*n/fz</code>
+|}

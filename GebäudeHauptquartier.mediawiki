@@ -13,13 +13,13 @@ Das Hauptquartier ist eines der zentralsten Gebäude in Last-War. Die Hauptaufga
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*7/(n+1))</code>
+|colspan="2"|<code>7*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>320*(n+1)+80</code>
+|colspan="2"|<code>320*n + 80</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>120*(n+1)+30</code>
+|colspan="2"|<code>120*n + 30</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -35,7 +35,7 @@ Das Hauptquartier ist eines der zentralsten Gebäude in Last-War. Die Hauptaufga
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<21</code>
-|<code>((3750*(n+1)*(n+1))-(11250*(n+1))+15000)/((bz*3)*(21-(n+1)))</code>
+|<code>(3750*n**2 - 11250*n + 15000)/(3*bz*(21 - n))</code>
 |-
-|colspan="2"|<code>((3750*(n+1)*(n+1))-(11250*(n+1))+15000)/(bz)</code>
+|colspan="2"|<code>(3750*n**2 - 11250*n + 15000)/bz</code>
 |}

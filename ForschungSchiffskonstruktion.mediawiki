@@ -1,0 +1,35 @@
+== Forschung - Schiffskonstruktion ==
+
+Damit ist es möglich seine eigenen Schiffmodelle aus einer Auswahl von Rümpfen, Antrieben, Waffen, Panzerungen und Sondermodulen zusammenzustellen, die gesondert erforscht werden müssen. Der Ausbau der Schiffkonstruktion verbessert Angriffswert und Verteidigungswert aller Schiffe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 1
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>30*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>2000*2**(n/2 - 1/2)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>1000*2**(n/2 - 1/2)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>36000*n/fz</code>
+|}

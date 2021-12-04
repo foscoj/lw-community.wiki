@@ -1,0 +1,36 @@
+== Forschung - Plasmaforschung ==
+
+Die Plasmaforschung ermöglicht den Bau und die Verbesserung von mächtigen Plasmakanonen. Spezialisierung Plasma +10 pro Stufe
+
+=== Voraussetzungen ===
+
+* forschungszentrale 10
+* ionisation 8
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>2*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>0</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>1875*2**n + 5625</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>3500*2**n + 10500</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>297000*n/fz</code>
+|}

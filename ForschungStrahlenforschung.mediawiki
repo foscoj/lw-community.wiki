@@ -1,0 +1,36 @@
+== Forschung - Strahlenforschung ==
+
+Die Strahlenforschung beschäftigt sich mit der Bündelung von Energie zu militärischen Zwecken. Sie ermöglicht die Herstellung von mächtigen Strahlenwaffen. Spezialisierung Strahlen +10 pro Stufe.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 15
+* energiebundelung 8
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>3*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>2500*n**2 + 7500</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>10000*n**2 + 30000</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>441000*n/fz</code>
+|}

@@ -14,25 +14,25 @@ Ein Fusionskraftwerk ist die effizienteste Methode um einen Planeten mit Energie
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*100/(n+1))</code>
+|colspan="2"|<code>100*n</code>
 |-
 |rowspan="2"|'''Roheisen'''
 |<code>n=1</code>
 |<code>25000</code>
 |-
-|colspan="2"|<code>(n+1)*20000+25000</code>
+|colspan="2"|<code>20000*n + 25000</code>
 |-
 |rowspan="2"|'''Kristall'''
 |<code>n=1</code>
 |<code>40000</code>
 |-
-|colspan="2"|<code>(n+1)*32000+40000</code>
+|colspan="2"|<code>32000*n + 40000</code>
 |-
 |rowspan="2"|'''Frubin'''
 |<code>n=1</code>
 |<code>20000</code>
 |-
-|colspan="2"|<code>(n+1)*16000+20000</code>
+|colspan="2"|<code>16000*n + 20000</code>
 |-
 |rowspan="2"|'''Orizin'''
 |<code>n=1</code>
@@ -53,5 +53,5 @@ Ein Fusionskraftwerk ist die effizienteste Methode um einen Planeten mit Energie
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*3))*3600</code>
+|colspan="2"|<code>1200*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

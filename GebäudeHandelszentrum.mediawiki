@@ -14,13 +14,13 @@ Das Handelszentrum ermöglicht es mit anderen Spielern einen Rohstoffhandel zu b
 |colspan="2"|<code>8</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*40/(n+1))</code>
+|colspan="2"|<code>40*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>6000*(2)^(n/2)</code>
+|colspan="2"|<code>6000*2**(n - 1/2)</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>2250*(2)^(n/2)</code>
+|colspan="2"|<code>2250*2**(n - 1/2)</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -29,11 +29,11 @@ Das Handelszentrum ermöglicht es mit anderen Spielern einen Rohstoffhandel zu b
 |colspan="2"|<code>0</code>
 |-
 |'''Frurozin'''
-|colspan="2"|<code>3250*(2)^(n/2)</code>
+|colspan="2"|<code>3250*2**(n - 1/2)</code>
 |-
 |'''Gold'''
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*4))*3600</code>
+|colspan="2"|<code>900*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

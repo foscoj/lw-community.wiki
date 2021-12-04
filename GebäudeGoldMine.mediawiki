@@ -13,19 +13,19 @@ Die Gold Mine dient dem Abbau von Gold, welches der wertvollste Rohstoff in Last
 |colspan="2"|<code>1</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*6/(n+1))</code>
+|colspan="2"|<code>6*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>((n+1)*200/25)^(2)+200</code>
+|colspan="2"|<code>64*n**2 + 200</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>((n+1)*125/25)^(2)+125</code>
+|colspan="2"|<code>25*n**2 + 125</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
 |-
 |'''Orizin'''
-|colspan="2"|<code>((n+1)*140/25)^(2)+140</code>
+|colspan="2"|<code>784*n**2/25 + 140</code>
 |-
 |'''Frurozin'''
 |colspan="2"|<code>0</code>
@@ -35,7 +35,7 @@ Die Gold Mine dient dem Abbau von Gold, welches der wertvollste Rohstoff in Last
 |-
 |rowspan="2"|'''Bauzeit'''
 |<code>n<21</code>
-|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*45*(21-(n+1))))*3600</code>
+|<code>80*(50*n**2/9 - 50*n/9 + 100/9)/(bz*(21 - n))</code>
 |-
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*20))*3600</code>
+|colspan="2"|<code>180*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}

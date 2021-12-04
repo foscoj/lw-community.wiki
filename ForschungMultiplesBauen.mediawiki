@@ -1,0 +1,36 @@
+== Forschung - Multiples Bauen ==
+
+Mit dieser Technologie ist es möglich zwei Gebäude gleichzeitig auf jedem Planeten zu bauen. Je höher die Ausbaustufe des Multiplen Bauens ist, desto geringer sind die Konstruktionszeiten der Zweitaufträge.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 10
+* hauptquartier 15
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>20*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>9000*2**n/(n + 1)</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>3500*2**n/(n + 1)</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>0</code>
+|-
+|'''Gold'''
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>117000*n/fz</code>
+|}

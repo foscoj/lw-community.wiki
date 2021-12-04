@@ -15,13 +15,13 @@ Der Handelsposten gibt die Möglichkeit Schiffe vom Händler zu erwerben. Diese 
 |colspan="2"|<code>4</code>
 |-
 |'''Punkte'''
-|colspan="2"|<code>((n+1)*(n+1)*80/(n+1))</code>
+|colspan="2"|<code>80*n</code>
 |-
 |'''Roheisen'''
-|colspan="2"|<code>7200*(1+n*0.8)</code>
+|colspan="2"|<code>7200*n + 1440</code>
 |-
 |'''Kristall'''
-|colspan="2"|<code>1000*(1+n*0.8)</code>
+|colspan="2"|<code>1000*n + 200</code>
 |-
 |'''Frubin'''
 |colspan="2"|<code>0</code>
@@ -30,11 +30,11 @@ Der Handelsposten gibt die Möglichkeit Schiffe vom Händler zu erwerben. Diese 
 |colspan="2"|<code>0</code>
 |-
 |'''Frurozin'''
-|colspan="2"|<code>5400*(1+n*0.8)</code>
+|colspan="2"|<code>5400*n + 1080</code>
 |-
 |'''Gold'''
 |colspan="2"|<code>0</code>
 |-
 |'''Bauzeit'''
-|colspan="2"|<code>(((100/9)*(0.5*(n+1)*(n+1)-0.5*(n+1)+1))/(bz*12))*3600</code>
+|colspan="2"|<code>300*(50*n**2/9 - 50*n/9 + 100/9)/bz</code>
 |}
