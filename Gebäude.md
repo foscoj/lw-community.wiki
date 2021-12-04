@@ -49,6 +49,6 @@
 ## Spezialgebäude
 
  * [Geheimdienstzentrum (Noberianer)](./GebäudeGeheimdienstzentrum)
- * [Recycler (Terraner)](./GebäudeRecycler)
+ * [Recycling Anlage (Terraner)](./GebäudeRecyclingAnlage)
  * [Werkstatt (Terraner)](./GebäudeWerkstatt)
  * [Kreditinstitut (Xianer)](./GebäudeKreditinstitut)
