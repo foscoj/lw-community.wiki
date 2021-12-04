@@ -1,0 +1,38 @@
+== Forschung - Kolonieverwaltung ==
+
+Die Kolonieverwaltung wird benötigt, um die Ordnung auf abgelegenen Kolonien Ihres Imperiums zu verwalten. Der Ausbau erhöht die mögliche Anzahl der eigenen Planeten.
+
+=== Voraussetzungen ===
+
+* forschungszentrale 15
+
+=== Formeln ===
+
+{| class="wikitable"
+|'''Punkte'''
+|colspan="2"|<code>80*n</code>
+|-
+|'''Roheisen'''
+|colspan="2"|<code>18750*n**2 + 56250</code>
+|-
+|'''Kristall'''
+|colspan="2"|<code>28750*n**2 + 86250</code>
+|-
+|'''Frubin'''
+|colspan="2"|<code>26250*n**2 + 78750</code>
+|-
+|'''Orizin'''
+|colspan="2"|<code>23750*n**2 + 71250</code>
+|-
+|'''Frurozin'''
+|colspan="2"|<code>10750*n**2 + 32250</code>
+|-
+|rowspan="2"|'''Gold'''
+|<code>n>=4</code>
+|<code>12500*n**2 + 37500</code>
+|-
+|colspan="2"|<code>0</code>
+|-
+|'''Forschungszeit'''
+|colspan="2"|<code>1125000*n/fz</code>
+|}
